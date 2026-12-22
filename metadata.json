@@ -1,0 +1,6 @@
+{
+  "name": "LinkShield AI — Smart Phishing & QR Code Detector",
+  "description": "BS CS 3rd-Semester Information Security Project: Explainable URL phishing analysis, QR-code decoding, and Gemini-powered security explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
